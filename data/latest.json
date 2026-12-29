@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v2.0.0-build.2",
-  "releaseName": "Koreplay v2.0.0-build.2",
-  "publishedAt": "2026-12-28T13:22:54Z",
-  "hostVersion": "1.0.21",
+  "releaseTag": "v2.0.0-build.3",
+  "releaseName": "Koreplay v2.0.0-build.3",
+  "publishedAt": "2026-12-29T07:40:08Z",
+  "hostVersion": "1.0.22",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.21",
-      "file": "Koreplay-mobile-universal-v1.0.21.apk",
+      "version": "1.0.22",
+      "file": "Koreplay-mobile-universal-v1.0.22.apk",
       "size": 19507648,
-      "sha256": "1c1aaca4a350823d8794bd240220757478aa2487b26633122dc641dfce4a5cd6"
+      "sha256": "2349244bb02bb541ae8399510bde3af2d773f814dff102e61ffbc104aa09fa33"
     },
     {
       "id": "ijk",
@@ -113,70 +113,70 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.23",
-      "file": "ui-arm64-v8a-v1.0.23.koreplugin",
-      "size": 5907827,
-      "sha256": "632a54c88b23a50acd76d03e127e0722fbd328fd5d3971d7b0af2b4a86c13dad"
+      "version": "1.0.25",
+      "file": "ui-arm64-v8a-v1.0.25.koreplugin",
+      "size": 5947976,
+      "sha256": "498aeaab70a416648e48f7fb4291fc0cfe609fc454545d777a7a552f3cf1edf7"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.23",
-      "file": "ui-armeabi-v7a-v1.0.23.koreplugin",
-      "size": 5907510,
-      "sha256": "fc6fed70a4c084aba8756816bcc68c2f152fc0342b6641c0883f4fb4e60c82e9"
+      "version": "1.0.25",
+      "file": "ui-armeabi-v7a-v1.0.25.koreplugin",
+      "size": 5947661,
+      "sha256": "6c14e4ef6e93154c0f1e12e75efe1e78f99b9af9b2649a6f5f48b8a5bbccf4b0"
     },
     {
       "id": "audio",
       "abi": "arm64-v8a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "听书",
       "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
       "kind": "extension",
       "mark": "AU",
       "en": "audio",
-      "file": "audio-arm64-v8a-v1.0.0.koreplugin",
-      "size": 190162,
-      "sha256": "921f1c2ff7d34acdb02004e0369a30ce530fab8c6602d63bfa2183549bdd173b"
+      "file": "audio-arm64-v8a-v1.0.1.koreplugin",
+      "size": 193978,
+      "sha256": "69a6745790617522c6f94d0a61e703d1186aafce1bf18b762a70c33933d56e97"
     },
     {
       "id": "audio",
       "abi": "armeabi-v7a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "听书",
       "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
       "kind": "extension",
       "mark": "AU",
       "en": "audio",
-      "file": "audio-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 190165,
-      "sha256": "c15b62ec11b6d8cf6fcea6b6df40040e43d03812d512b10e06b925897ea5ec6d"
+      "file": "audio-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 193977,
+      "sha256": "0f662141c82513f5821201a99f689e23c90d62389e461aef66e6f02dbec45a1c"
     },
     {
       "id": "comic",
       "abi": "arm64-v8a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "漫画",
       "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
       "kind": "extension",
       "mark": "CO",
       "en": "comic",
-      "file": "comic-arm64-v8a-v1.0.0.koreplugin",
-      "size": 213114,
-      "sha256": "b416d6dc50076564de02fdf1aaa440aeae0e21648d373f3a118644a11bccecbf"
+      "file": "comic-arm64-v8a-v1.0.1.koreplugin",
+      "size": 216832,
+      "sha256": "8d1528aebb74935b63265b1a58af58531abc8bfb2af0e91ac98a65c051e14660"
     },
     {
       "id": "comic",
       "abi": "armeabi-v7a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "漫画",
       "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
       "kind": "extension",
       "mark": "CO",
       "en": "comic",
-      "file": "comic-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 213117,
-      "sha256": "adc95fab841000e331032e1be8a2a5afea1299aa5adb25d578582b2090453c08"
+      "file": "comic-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 216833,
+      "sha256": "3fb58b9b0f954c88962da4a6535c9dea8ac6101262305b3a4a9bf11778bb1fc5"
     },
     {
       "id": "demo",
@@ -233,28 +233,28 @@
     {
       "id": "novel",
       "abi": "arm64-v8a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "小说",
       "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
       "kind": "extension",
       "mark": "NO",
       "en": "novel",
-      "file": "novel-arm64-v8a-v1.0.0.koreplugin",
-      "size": 250525,
-      "sha256": "51c17527e7ef3904508296425cac6f1fd6e3e1df412f06196099f212ab1058cd"
+      "file": "novel-arm64-v8a-v1.0.1.koreplugin",
+      "size": 253154,
+      "sha256": "07f89d8cd08cb16299dfbf9caa191fb9bbcc2a4bd71556e5df7550221c140583"
     },
     {
       "id": "novel",
       "abi": "armeabi-v7a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "小说",
       "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
       "kind": "extension",
       "mark": "NO",
       "en": "novel",
-      "file": "novel-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 250524,
-      "sha256": "a6b9cdf0b9cb8e520ccb943042455791cba911496c3630ffb58f94ca791a5479"
+      "file": "novel-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 253158,
+      "sha256": "cc957cd8676f2d539840aff2541bfeecf95446ee35256e153cec69f16aba2aca"
     },
     {
       "id": "zhuiju",
